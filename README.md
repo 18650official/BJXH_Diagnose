@@ -34,6 +34,9 @@ sha256sum watermarked.jpg
 
 两项 `gpg --verify` 均返回 `Good signature`，且 `sha256sum` 输出与 `proof.txt.asc` 中的哈希一致，即证明文件完整无篡改且由该私钥持有人签发。
 
+## 图片速览
+![image](watermarked.jpg)
+
 ## 实时身份核验
 
 如对图片归属仍有疑问，或怀疑他人盗用本仓库文件冒充，可随时在 X 上指定任意一段包含当天日期的随机文本，由本人使用对应私钥现场执行 `gpg --clearsign` 回复核验。
